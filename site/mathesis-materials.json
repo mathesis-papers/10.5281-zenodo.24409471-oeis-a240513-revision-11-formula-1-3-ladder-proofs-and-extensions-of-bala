@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "hardin240513-ladder-formulas",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/hardin240513-ladder-formulas",
-  "site_url": "https://papers.trureturing.org/hardin240513-ladder-formulas/",
   "doi": "10.5281/zenodo.24409472",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/hardin240513-ladder-formulas",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/hardin240513-ladder-formulas/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "hardin240513-ladder-formulas"
 }
